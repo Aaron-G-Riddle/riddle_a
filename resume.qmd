@@ -1,0 +1,6 @@
+---
+title: "resume"
+format: html
+---
+
+![Aaron Riddle's Resume](./docs/Aaron Riddles Resume.png)
