@@ -3,4 +3,4 @@ title: "resume"
 format: html
 ---
 
-![Aaron Riddle's Resume](./docs/Aaron Riddles Resume.png)
+![Aaron Riddle's Resume](./Images/Aaron Riddles Resume.png)
